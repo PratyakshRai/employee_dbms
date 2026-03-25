@@ -14,6 +14,12 @@
   <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
+## 🌐 Live Deployments
+* **Frontend (React UI)**: [https://employee-dbms-jn88-iz67twz0q-pratyakshrais-projects.vercel.app/](https://employee-dbms-jn88-iz67twz0q-pratyakshrais-projects.vercel.app/)
+* **Backend (Express API)**: [https://employee-dbms-eta.vercel.app/api/employees](https://employee-dbms-eta.vercel.app/api/employees)
+
+---
+
 ## 📝 Table of Contents
 - [About the Project](#-about-the-project)
 - [Key Features](#-key-features)

@@ -1,0 +1,9 @@
+# Standard Node/React Ignore
+node_modules/
+dist/
+build/
+.DS_Store
+
+# SECURE CREDENTIALS - NEVER UPLOAD
+backend/.env
+.env
